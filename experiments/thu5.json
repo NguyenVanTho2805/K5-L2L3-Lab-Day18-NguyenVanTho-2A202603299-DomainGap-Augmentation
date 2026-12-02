@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3, thêm một bản sao ảnh mô phỏng đổi màu theo ảnh thật (style hist, nâng cao): kỳ vọng thu hẹp khác biệt màu sắc giữa CARLA và ảnh thật nên AP50 thật tăng.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "style": "hist", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

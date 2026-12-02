@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3, thêm mosaic 0.5 (nâng cao): ghép bốn ảnh làm vật nhỏ lại và đặt vật ảnh thật cạnh nền ảnh mô phỏng, kỳ vọng giúp vật nhỏ ở xa nhưng có thể làm person quá nhỏ.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

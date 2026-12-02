@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp hai thay đổi có ích: giữ fliplr và mosaic của thu4, tăng ảnh mô phỏng từ 100 lên 200 như thu1, kỳ vọng person tăng thêm nhờ nhiều ví dụ hơn.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

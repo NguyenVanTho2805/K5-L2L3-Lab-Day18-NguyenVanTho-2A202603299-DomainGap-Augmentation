@@ -1,0 +1,85 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu3, thêm một bản sao ảnh mô phỏng đổi màu theo ảnh thật (style hist, nâng cao): kỳ vọng thu hẹp khác biệt màu sắc giữa CARLA và ảnh thật nên AP50 thật tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "hist",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "e9b509eb3aa3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 5,
+        "fp": 11,
+        "ap50": 25.1,
+        "recall": 20.0,
+        "precision": 31.2
+      },
+      "car": {
+        "support": 106,
+        "tp": 68,
+        "fp": 18,
+        "ap50": 68.8,
+        "recall": 64.2,
+        "precision": 79.1
+      },
+      "all": {
+        "support": 131,
+        "tp": 73,
+        "fp": 29,
+        "ap50": 47.0,
+        "recall": 55.7,
+        "precision": 71.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 3,
+        "ap50": 99.2,
+        "recall": 92.3,
+        "precision": 88.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 3,
+        "ap50": 99.6,
+        "recall": 95.8,
+        "precision": 93.9
+      }
+    }
+  }
+}

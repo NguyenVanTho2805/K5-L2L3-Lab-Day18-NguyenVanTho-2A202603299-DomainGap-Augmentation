@@ -1,0 +1,10 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật: kỳ vọng AP50 trên ảnh thật tăng nhờ có nhiều ví dụ person hơn, dù ảnh mô phỏng khác phong cách.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
